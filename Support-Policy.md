@@ -68,39 +68,14 @@ For Public Cloud customers, there is no SLA.  Instead there is a ‘SLO’ or �
 The SLOs documented here for response and resolution times are the Modulus Customer Support’s internal guidelines. They are provided here for information purposes only and are not legal commitments or agreements.
 
  
-Response and Resolution SLOs during business hours
-
-Severity
-
-Case reported via
-
-Initial Support Response
-
-Support Resolution
-
-Severity 1 – Production System Down
-
-Web / Email
-
-< Three Hours
-
-7 Days
-
-Severity 2 – Restricted Operations
-
-Web / Email
-
-Five Hours
-
-14 Days
-
-Severity 3 – Question/Inconvenience/Cosmetic
-
-Web / Email
-
-One Business Day
-
-21 Days
+| Response and Resolution SLOs during business hours                                                           |
+|:------------------------------------------------------------------------------------------------------------:|
+|:--------------------------------------------:|:-----------------:|:------------------------:|:--------------:|
+| Severity                                     | Case reported via | Initial Support Response | Support Resolution|
+|:--------------------------------------------:|:-----------------:|:------------------------:|:---------------:|
+| Severity 1 – Production System Down          | Web / Email       | < Three Hours            |    7 Days       |
+| Severity 2 – Restricted Operations           | Web / Email       | Five Hours               |  14 Days        |
+| Severity 3 – Question/Inconvenience/Cosmetic | Web / Email       | One Business Day         | 21 Days         |
 
  
 # 7. Premium Support
