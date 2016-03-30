@@ -72,21 +72,20 @@ I'm getting the following when I go to my project URL: `'Unable to Connect to an
 
 + This is a message from the load balancer when it does not receive a response from your application. Typically, this either means that your app is running, but is not listening on the right port, or your app is not running. 
 
-### 1. The first step you should take is to check the project logs.
-Checking logs can be done from the web dashboard of your project, or the CLI.
+#### 1. The first step you should take is to check the project logs. Checking logs can be done from the web dashboard of your project, or the CLI.
 
-### 2. If you are getting a Mongo auth error then you will want to check your environment variable for MONGO_URL.
+#### 2. If you are getting a Mongo auth error then you will want to check your environment variable for MONGO_URL.
 Common issues with the MONGO_URL include:
 
 + incorrect username / password (this can be set from the mongodb web dashboard)
 + having unicode characters in the connection string (or any env var)
 + having '@' or a colon ' : ' in the password or username
 
-### 3. Your logs show a ROOT_URL issue
+#### 3. Your logs show a ROOT_URL issue
 
 + this is typically due to not having 'http://' before the rest of the project URL.
 
-### 4. Logs show 'cannot find property 'example' of null'
+#### 4. Logs show 'cannot find property 'example' of null'
 or 'cannot read property 'example' of undefined'
 
     /mnt/app/programs/server/npm/mongo/node_modules/mongodb/lib/mongodb/connection/base.js:246
@@ -100,7 +99,7 @@ or 'cannot read property 'example' of undefined'
 + In this case you will want to check all modules which use mongodb, and make sure they are up to date.
 + In similar cases check your configuration for Meteor.  Check your Meteor settings (file or env var)
 
-### 5. No relevant data is shown in the logs that can help with debugging!
+#### 5. No relevant data is shown in the logs that can help with debugging!
 
 + Verify the servo size of your project (can be seen in the admin panel of your project dashboard)
 + Check your 'metrics' page of the web dashboard.
