@@ -13,7 +13,9 @@ If you would like to exercise the platform and don’t have an application ready
 More about application setup can be found in the application guidelines.
 
 Use the environment variable PORT.
+
 `app.listen(process.env.PORT)`
+
 Specify your dependencies in the package.json file.
 
     {
