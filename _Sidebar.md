@@ -1,3 +1,4 @@
++ [Home](https://github.com/onmodulus/help/wiki)
 + [Getting Started](https://github.com/onmodulus/help/wiki/Getting-Started)
 + [Projects](https://github.com/onmodulus/help/wiki/Projects)
 + [Meteor](https://github.com/onmodulus/help/wiki/Meteor)
