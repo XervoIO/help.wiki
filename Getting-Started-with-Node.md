@@ -31,16 +31,18 @@ Specify your dependencies in the package.json file.
     }
 
 Specify the main file in your package.json.
-`{`
-  `"name": "my-application",`
-  `"version": "0.0.1",`
-  `"description": "My application description.",`
-  `"main": "path/to/custom_main.js",`
-  `"dependencies" : {`
-    `"express" : "2.5.x",`
-    `"ejs" : "0.8.x"`
-  `}`
-`}`
+
+    {
+      "name": "my-application",
+      "version": "0.0.1",
+      "description": "My application description.",
+      "main": "path/to/custom_main.js",
+      "dependencies" : {
+      "express" : "2.5.x",
+      "ejs" : "0.8.x"
+      }
+    }
+
 Specify the version of Node your application requires.
 `{`
   `"name": "my-application",`
