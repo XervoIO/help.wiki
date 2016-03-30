@@ -6,29 +6,31 @@ Modulus' free support offering is available only for the customers which have pr
 
 ## Configuration Issues
 
-General configuration issues of platform preventing deployment of applications
-Best practices for configuration of supported applications
-​General questions about supported runtimes (Node.js, Java, Meteor, Static Sites, Python)
-Troubleshooting
++ General configuration issues of platform preventing deployment of applications
++ Best practices for configuration of supported applications
++ ​General questions about supported runtimes (Node.js, Java, Meteor, Static Sites, Python)
 
-Identifying problems preventing an application from starting or running
-Providing workarounds or resolutions for known problems
-Answering general how-to questions, and providing pointers to documentation
-Troubleshooting supported runtimes showing erratic or faulty behavior, independent of the user's application code
-Not Covered
+## Troubleshooting
 
-## Modulus technical support services do not extend to the following areas:
++ Identifying problems preventing an application from starting or running
++ Providing workarounds or resolutions for known problems
++ Answering general how-to questions, and providing pointers to documentation
++ Troubleshooting supported runtimes showing erratic or faulty behavior, independent of the user's application code
 
-General debugging of user applications
-Rewriting application code for compatibility with Modulus
-​Modifying and/or patching third party or Open Source software packages for compatibility with Modulus
+## Not Covered
+
+Modulus technical support services do not extend to the following areas:
+
++ General debugging of user applications
++ Rewriting application code for compatibility with Modulus
++ ​Modifying and/or patching third party or Open Source software packages for compatibility with Modulus
 
 # 2. Who can contact support?
 
 Limited free technical support is available to all verified users of Modulus. Support requests will only be processed if:
 
-The request is made through one of our official support channels (see below)
-​The request originates from a registered Modulus account email address
++ The request is made through one of our official support channels (see below)
++ ​The request originates from a registered Modulus account email address
 
 # 3. Support Channels
 
