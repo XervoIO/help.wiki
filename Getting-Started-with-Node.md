@@ -1,8 +1,6 @@
 Welcome to Modulus! This guide will walk you through all the necessary steps to deploy a Node.js application on the Modulus platform.
 
-Video
-
-IFrame
+![Getting Started](//www.youtube.com/embed/y7EeRoW-asM)
 
 # 1. Write Something
 
