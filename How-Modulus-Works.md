@@ -91,4 +91,4 @@ The balancer will immediately try all servos until it is able to successfully pr
 
 For global applications that are scaled to multiple regions, Modulus recommends making use of a managed DNS service like Dyn or Route53, so that users are always sent to the load balancer closest to them.
 
-Go to top
+[Go to top](https://github.com/onmodulus/help/wiki/How-Modulus-Works#top)
