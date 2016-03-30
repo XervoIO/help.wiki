@@ -69,8 +69,8 @@ The SLOs documented here for response and resolution times are the Modulus Custo
 
  
 | Response and Resolution SLOs during business hours                                                        |
+|:---------------------------------------------------------------------------------------------------------:|
 | Severity                              | Case reported via | Initial Support Response | Support Resolution |
-|:-------------------------------------:|:-----------------:|:------------------------:|:------------------:|
 | Severity 1 – Production System Down   | Web / Email       | < Three Hours            |    7 Days          |
 | Severity 2 – Restricted Operations    | Web / Email       | Five Hours               |  14 Days           |
 | Severity 3 – Question/Inconvenience   | Web / Email       | One Business Day         | 21 Days            |
