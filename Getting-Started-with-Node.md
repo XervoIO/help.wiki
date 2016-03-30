@@ -6,17 +6,18 @@ IFrame
 
 # 1. Write Something
 
-Modulus Demo App
+### Modulus Demo App
 
 If you would like to exercise the platform and don’t have an application ready yet, grab the Modulus demo application.
 
-​git clone git://github.com/onmodulus/modulus-demo.git
-Setup Your Application
+`​git clone git://github.com/onmodulus/modulus-demo.git`
+
+### Setup Your Application
 
 More about application setup can be found in the application guidelines.
 
 Use the environment variable PORT.
-app.listen(process.env.PORT)
+`app.listen(process.env.PORT)`
 Specify your dependencies in the package.json file.
 
     {
@@ -25,9 +26,9 @@ Specify your dependencies in the package.json file.
       "description": "My application description.",
       "main": "app.js",
       "dependencies" : {
-      "express" : "2.5.x",
-      "ejs" : "0.8.x"
-      }
+        "express" : "2.5.x",
+        "ejs" : "0.8.x"
+        }
     }
 
 Specify the main file in your package.json.
@@ -38,25 +39,26 @@ Specify the main file in your package.json.
       "description": "My application description.",
       "main": "path/to/custom_main.js",
       "dependencies" : {
-      "express" : "2.5.x",
-      "ejs" : "0.8.x"
+        "express" : "2.5.x",
+        "ejs" : "0.8.x"
       }
     }
 
 Specify the version of Node your application requires.
-`{`
-  `"name": "my-application",`
-  `"version": "0.0.1",`
-  `"description": "My application description.",`
-  `"main": "path/to/custom_main.js",`
-  `"dependencies" : {`
-    `"express" : "2.5.x",`
-    `"ejs" : "0.8.x"`
-  `},`
-  `"engines" : {`
-    `"node": "0.10.x"`
-  `}`
-`}`
+
+    {
+      "name": "my-application",
+      "version": "0.0.1",
+      "description": "My application description.",
+      "main": "path/to/custom_main.js",
+      "dependencies" : {
+        "express" : "2.5.x",
+        "ejs" : "0.8.x"
+      },
+      "engines" : {
+        "node": "0.10.x"
+      }
+    }
 
 # 2. Install the Modulus CLI (optional)
 
