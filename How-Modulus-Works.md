@@ -3,9 +3,10 @@ Modulus is a Platform as a Service (PaaS). Our goal is to abstract the difficult
 The simplicity of using Modulus hides a tremendous amount of activity happening behind the scenes. This article describes the technical details of how Modulus works and what happens between you deploying source code and the source code running in production.
 
 Modulus has a lot of features, but the core of the platform boils down to three major pieces:    
-    1. Deploying - pushing new revisions of your product and getting those into production.
-    2. Scaling - once a product is deployed, scaling it up to meet any amount of demand.
-    3. Load balancing - ensure even distribution of traffic across all of your application instances.
+
+1. Deploying - pushing new revisions of your product and getting those into production.
+2. Scaling - once a product is deployed, scaling it up to meet any amount of demand.
+3. Load balancing - ensure even distribution of traffic across all of your application instances.
 
 In each of these pieces, Modulus makes use of Docker for its containerization technology. All customer applications are run inside Docker containers to ensure proper resource and security isolation without requiring the overhead of traditional virtual machines. 
 
