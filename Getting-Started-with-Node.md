@@ -74,74 +74,78 @@ If you are using the CLI you will need to log in before you can create or deploy
 
 The Modulus CLI stores authentication information locally (as a token, not actual usernames and passwords), so logins are only required once.
 
-`$ modulus login`
-`Welcome to Modulus`
-`[?] Enter your username or email: parker@example.com`
-`[?] Enter your password:`
-`[✓] Signed in as user spiderman`
-If you created an account using GitHub, you can use the --github (-g) option to log in with your GitHub credentials.
+    $ modulus login
+    Welcome to Modulus
+    [?] Enter your username or email: parker@example.com
+    [?] Enter your password:
+    [✓] Signed in as user spiderman
+
+If you created an account using GitHub, you can use the `--github` (`-g`) option to log in with your GitHub credentials.
 
 Note: Github logins do not work with two-factor authentication enabled.
 
-`$ modulus login --github`
-`Welcome to Modulus`
-`[?] Enter your GitHub username or email: pparker`
-`[?] Enter your password:`
-`[✓] Signed in as user spiderman`
+    $ modulus login --github
+    Welcome to Modulus
+    [?] Enter your GitHub username or email: pparker
+    [?] Enter your password:
+    [✓] Signed in as user spiderman
 
 # 4. Create Project
 
 A project can be created through the user dashboard in the web interface, or through the Modulus CLI.
 
-## Modulus CLI
+### Modulus CLI
 
 Run the project create command.
 
-`$ modulus project create`
-`Welcome to Modulus`
-`You are logged in as spiderman`
-`[?] Enter a project name: Lizard Locator`
+    $ modulus project create
+    Welcome to Modulus
+    You are logged in as spiderman
+    [?] Enter a project name: Lizard Locator
+
 You can optionally pass in the name of your project to the project create command.
 
-`$ modulus project create "Lizard Locator"`
-`Welcome to Modulus`
-`You are logged in as spiderman`
-`Creating project Lizard Locator`
-`[√] New project Lizard Locator created.`
+    $ modulus project create "Lizard Locator"
+    Welcome to Modulus
+    You are logged in as spiderman
+    Creating project Lizard Locator
+    [√] New project Lizard Locator created.
 
-## Web Interface
+### Web Interface
 
 When you first log in you will see an empty project list. Click "Create New Project" and type in your project name.
 
 
 # 5. Deploy
 
-Modulus CLI
+### Modulus CLI
 
 Run the deploy command. This will zip and deploy your current directory, or the path your provide to the command.
 
-$ cd path/to/project
-$ modulus deploy
-[?] Are you sure you want to use project Lizard Locator? (yes)
-Compressing project...
-6.6 MB written
-Uploading project...
-Upload progress [===================] 100%
-Deploying Project...
-Deploying [       =            ]
-[✓] Lizard Locator running at lizard-locator-895.onmodulus.net
-Web Interface
+    $ cd path/to/project
+    $ modulus deploy
+    [?] Are you sure you want to use project Lizard Locator? (yes)
+    Compressing project...
+    6.6 MB written
+    Uploading project...
+    Upload progress [===================] 100%
+    Deploying Project...
+    Deploying [       =            ]
+    [✓] Lizard Locator running at lizard-locator-895.onmodulus.net
+
+### Web Interface
 
 Zip Your Project Directory
 
 You can use any zip tool of your choice. If you’re on Mac or Linux, here’s a convenient way to zip the contents using the command line.
 
-$ cd path/to/project
-$ zip -r myProject.zip .
+    $ cd path/to/project
+    $ zip -r myProject.zip .
+
 (Don’t forget the dot at the end)
 Windows does not provide a zip command by default, but you can zip items through the GUI.
 
-Upload the Zip File
+#### Upload the Zip File
 
 Log in to Modulus and enter your project's dashboard by clicking its name in the project list. Locate the Deploy block in the upper-right-hand corner and click the "Browse" button.
 
