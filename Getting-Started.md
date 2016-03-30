@@ -1,6 +1,6 @@
 # Getting Started
 
-+ How Modulus Works
++ [How Modulus Works](https://github.com/onmodulus/help/wiki/How-Modulus-Works)
 + Getting Started with Node.js
 + Getting Started with Meteor.js
 + Getting Started with NGINX / Static
