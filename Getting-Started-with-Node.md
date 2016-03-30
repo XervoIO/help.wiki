@@ -18,16 +18,17 @@ More about application setup can be found in the application guidelines.
 Use the environment variable PORT.
 app.listen(process.env.PORT)
 Specify your dependencies in the package.json file.
-`{`
-  `"name": "my-application",`
-  `"version": "0.0.1",`
-  `"description": "My application description.",`
-  `"main": "app.js",`
-  `"dependencies" : {`
-    `"express" : "2.5.x",`
-    `"ejs" : "0.8.x"`
-  `}`
-`}`
+    {
+    "name": "my-application",
+    "version": "0.0.1",
+    "description": "My application description.",
+    "main": "app.js",
+    "dependencies" : {
+    "express" : "2.5.x",
+    "ejs" : "0.8.x"
+    }
+    }
+
 Specify the main file in your package.json.
 `{`
   `"name": "my-application",`
