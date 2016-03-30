@@ -6,15 +6,20 @@ If you believe documentation is out of date, submit an issue.
 
 # Support Topics
 
++ [Support Policies](https://github.com/onmodulus/help/wiki/Support-Policies)
 + [Getting Started](https://github.com/onmodulus/help/wiki/Getting-Started)
 + [Projects](https://github.com/onmodulus/help/wiki/Projects)
 + [Node](https://github.com/onmodulus/help/wiki/Node)
 + [Meteor](https://github.com/onmodulus/help/wiki/Meteor)
-+ [Support Policies](https://github.com/onmodulus/help/wiki/Support-Policies)
 + [Billing](https://github.com/onmodulus/help/wiki/Billing)
 + [Modulus MongoDB](https://github.com/onmodulus/help/wiki/Modulus-MongoDB)
 + [Command Line Interface (CLI)](https://github.com/onmodulus/help/wiki/Command-Line-Interface)
 + [Add-on Provider Documentation](https://github.com/onmodulus/help/wiki/Add-on-Provider-Documentation)
+
+# Support Policies and Documentation
+
++ Support Policy
++ MongoDB Support Policy
 
 # Getting Started
 
@@ -30,20 +35,6 @@ If you believe documentation is out of date, submit an issue.
 + Application Guidelines
 + Organizations
 + Transfers
-
-# Projects
-
-+ Modulus Runtimes
-+ File Storage
-+ Graceful Shutdowns
-+ Setting Node.js version
-+ Using Custom Domains
-+ SSL Setup Guide
-+ Project Logs
-+ Project Metrics
-+ Project Notifications
-+ Project Administration
-+ Project Auto-Scaling
 
 # Node
 
@@ -63,11 +54,19 @@ If you believe documentation is out of date, submit an issue.
 + Kadira
 + GridFS
 + PhantomJS
+# Projects
 
-# Support Policies and Documentation
-
-+ Support Policy
-+ MongoDB Support Policy
++ Modulus Runtimes
++ File Storage
++ Graceful Shutdowns
++ Setting Node.js version
++ Using Custom Domains
++ SSL Setup Guide
++ Project Logs
++ Project Metrics
++ Project Notifications
++ Project Administration
++ Project Auto-Scaling
 
 # Billing
 
