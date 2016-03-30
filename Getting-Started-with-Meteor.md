@@ -102,6 +102,7 @@ or 'cannot read property 'example' of undefined'
 + In similar cases check your configuration for Meteor.  Check your Meteor settings (file or env var)
 
 5. No relevant data is shown in the logs that can help with debugging!
+
 + Verify the servo size of your project (can be seen in the admin panel of your project dashboard)
 + Check your 'metrics' page of the web dashboard.
 + If you're seeing RAM usage that is high or close (within 50-100MB) of your servo size then you should up your servo size.  The recommended servo size for all meteor projects is a 512MB servo.
