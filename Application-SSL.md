@@ -4,40 +4,44 @@ Alternatively, the ExpeditedSSL Add-On will walk you through the setup process a
 
 Since there are many choices involved with picking the right certificate for your needs, we will only document the process after purchase. In this example, we are using a wildcard certificate, purchased from Namecheap, with Comodo as our Certificate Authority (CA).
 
-GENERATING A CERTIFICATE SIGNING REQUEST
+# GENERATING A CERTIFICATE SIGNING REQUEST
 
 Once you have your certificate purchased, you will have to create a Certificate Signing Request, or CSR. This will allow the CA verify that you are who you say you are, and that the certificate (and domain) belongs to you.
 
 In order to generate a CSR, you will need a command-line tool called OpenSSL. It is available for every major platform, and allows us to easily generate the files the CA is looking for. Once you have OpenSSL installed, open up a terminal window. We first need to generate a private key.
 
-$ sudo openssl genrsa -out moxles.com.key 2048
-Generating RSA private key, 2048 bit long modulus
-...........................................
-................................................+++
-......................................+++
-e is 65537 (0x10001)
+    $ sudo openssl genrsa -out moxles.com.key 2048
+    Generating RSA private key, 2048 bit long modulus
+    ...........................................
+    ................................................+++
+    ......................................+++
+    e is 65537 (0x10001)
+
 Keep this private key around. You will have to provide it to Modulus later. For now we have to use it to generate the CSR itself. Again, we are going to use OpenSSL to do this.
 
-> sudo openssl req -new -key moxles.com.key -out moxles.com.csr
+    > sudo openssl req -new -key moxles.com.key -out moxles.com.csr
+
 You are about to be asked to enter information that will be incorporated
 into your certificate request.
+
 What you are about to enter is what is called a Distinguished Name or a DN.
 There are quite a few fields but you can leave some blank
 For some fields there will be a default value,
 If you enter '.', the field will be left blank.
------
-Country Name (2 letter code) [AU]:US
-State or Province Name (full name) [Some-State]:Ohio
-Locality Name (eg, city) []:Springfield
-Organization Name (eg, company) [Internet Widgits Pty Ltd]:Software, Inc.
-Organizational Unit Name (eg, section) []:Domain Department
-Common Name (e.g. server FQDN or YOUR name) []:*.moxles.com
-Email Address []:john.doe@example.com
+`-----`
+    Country Name (2 letter code) [AU]:US
+    State or Province Name (full name) [Some-State]:Ohio
+    Locality Name (eg, city) []:Springfield
+    Organization Name (eg, company) [Internet Widgits Pty Ltd]:Software, Inc.
+    Organizational Unit Name (eg, section) []:Domain Department
+    Common Name (e.g. server FQDN or YOUR name) []:*.moxles.com
+    Email Address []:john.doe@example.com
 
-Please enter the following 'extra' attributes
-to be sent with your certificate request
-A challenge password []:
-An optional company name []:
+    Please enter the following 'extra' attributes
+    to be sent with your certificate request
+    A challenge password []:
+    An optional company name []:
+
 Notice that I have not passed in a challenge password. This is important because Modulus does not support                      password-protected certificates. You should always leave this empty when generating a CSR.
 
 # USING THE CSR
