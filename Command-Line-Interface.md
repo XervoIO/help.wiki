@@ -1,5 +1,5 @@
 # Command Line Interface (CLI)
 
 + [Modulus CLI Basics](https://github.com/onmodulus/help/wiki/Modulus-CLI-Basics)
-+ Generating and Using API Tokens
++ [CLI Quick Reference](https://github.com/onmodulus/help/wiki/CLI-Quick-Reference)
 + Ignoring Files During a Deploy
