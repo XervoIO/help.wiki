@@ -6,6 +6,6 @@
 + [Application SSL Setup](https://github.com/onmodulus/help/wiki/Application-SSL)
 + [Project Logs](https://github.com/onmodulus/help/wiki/Project-Logs)
 + Project Metrics
-+ Project Notifications
++ [Project Notifications](https://github.com/onmodulus/help/wiki/Project-Notifications)
 + Project Administration
 + Project Auto-Scaling
