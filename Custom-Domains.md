@@ -18,16 +18,16 @@ Modulus has many balancers in different regions and providers. The rest of this 
  
 
 |Amazon Web Services|      Joyent |Digital Ocean |
-|:-----------------:|:--------------:|:-------------:|
-| US East           |US East         | US East       |
-| 54.236.216.66     |72.2.116.221    |104.236.66.147 |
-| 52.4.134.139      |72.2.116.217    |104.236.69.131 |
-|  EU Amsterdam     | EU Amsterdam   | EU Amsterdam  |
-|    n/a            |37.153.100.41   | n/a           |
-|    n/a            |37.153.100.39   | n/a           |
-| Asia Singapore    | Asia Singapore | Asia Singapore|
-| n/a               | n/a            |128.199.68.65  |
-| n/a               | n/a            |128.199.68.64  |
+|:-----------------:|:----------------:|:-----------------:|
+| **US East**       |**US East**       | **US East**       |
+| 54.236.216.66     |72.2.116.221      |104.236.66.147     |
+| 52.4.134.139      |72.2.116.217      |104.236.69.131     |
+|  **EU Amsterdam** |**EU Amsterdam**  |**EU Amsterdam**   |
+|    n/a            |37.153.100.41     | n/a                |
+|    n/a            |37.153.100.39     | n/a               |
+|**Asia Singapore** |**Asia Singapore**|**Asia Singapore** |
+| n/a               | n/a              |128.199.68.65      |
+| n/a               | n/a              |128.199.68.64      |
 
 
 
