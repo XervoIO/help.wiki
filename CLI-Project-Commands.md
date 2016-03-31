@@ -122,7 +122,7 @@ Prompts
 
 | Options | Description  |
 |:-------:|-------------:|
-| select project |	If you have more than one project, you must select the project before continuing. |
+| select project |	If you have more than one project, select the correct project |
 
 ##### Example - Single Region
 
