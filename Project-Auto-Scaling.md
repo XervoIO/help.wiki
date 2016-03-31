@@ -21,7 +21,7 @@ If you have notifications setup for “scaling,” you will receive a notificati
 
 For each region, set the maximum and minimum servos you want to use.
 
-#### Note: Projects only scale up 1 servo at a time. After each increment, Auto Scaling will wait until enough data is generated to scale up or down again.
+##### Note: Projects only scale up 1 servo at a time. After each increment, Auto Scaling will wait until enough data is generated to scale up or down again.
 
 Note: You must be running at least one servo in a region for auto scaling rules to be run. For more information on setting your servo regions, please visit the Scaling documentation.
 
@@ -42,4 +42,4 @@ Repeat this step if you need to add more rules.
 
 Once you have finished entering all of your regions and rules, you are ready to go.
 
-#### Note: If you have conflicting rules, Auto Scaling will scale up to ensure that your project has enough capacity.
+##### Note: If you have conflicting rules, Auto Scaling will scale up to ensure that your project has enough capacity.
