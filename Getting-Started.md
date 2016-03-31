@@ -3,7 +3,7 @@
 + [How Modulus Works](https://github.com/onmodulus/help/wiki/How-Modulus-Works)
 + [Getting Started with Node.js](https://github.com/onmodulus/help/wiki/Getting-Started-with-Node)
 + [Getting Started with Meteor.js](https://github.com/onmodulus/help/wiki/Getting-Started-with-Meteor)
-+ Getting Started with NGINX / Static
++ [Getting Started with NGINX / Static](https://github.com/onmodulus/help/wiki/Getting-Started-with-Static)
 + Getting Started with Java
 + Getting Started with PHP
 + Getting Started with Corticon
