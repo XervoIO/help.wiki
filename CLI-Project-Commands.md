@@ -216,9 +216,9 @@ Retrieves the last 2000 lines of the selected project's logs.
 
 | Options | Description  |
 |:-------:|-------------:|
-| -p (--project-name) |	The project to retrieve logs from, specified as the project name. This will skip the project selection prompt and get the logs directly from the project with the name specified. |
-| -d (--download) |	Flag that signals to download the logs instead of printing them. |
-| -o (--output)	| Specifies the file to download to. Must be file type tar.gz. |
+| -p (--project-name) |	The project to retrieve logs from |
+| -d (--download) |	Flag that signals to download the logs |
+| -o (--output)	| Specifies the file to download. Must be file type tar.gz |
 
 **Prompts**
 
