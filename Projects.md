@@ -3,7 +3,7 @@
 + [Modulus Runtimes](https://github.com/onmodulus/help/wiki/Modulus-Runtimes)
 + [Graceful Shutdowns](https://github.com/onmodulus/help/wiki/Graceful-Shutdowns)
 + [Using Custom Domains](https://github.com/onmodulus/help/wiki/Custom-Domains)
-+ SSL Setup Guide
++ [Application SSL Setup](https://github.com/onmodulus/help/wiki/Application-SSL)
 + Project Logs
 + Project Metrics
 + Project Notifications
