@@ -9,7 +9,7 @@
 + Getting Started with Corticon
 + Getting Started with .NET
 + [Getting Started with Python](https://github.com/onmodulus/help/wiki/Getting-Started-with-Python)
-+ Using Add-ons
++ [Using Add-ons](https://github.com/onmodulus/help/wiki/Using-Add-Ons)
 + Using Modulus MongoDB
 + Application Guidelines
 + Organizations
