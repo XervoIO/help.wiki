@@ -26,6 +26,7 @@ The output will look like this (when exporting from Modulus):
 
 
 The command would look like this for exporting from Compose:
+
     $ mongodump -h alex.mongohq.com:10096 -u root -p root 
     --authenticationDatabase Brandon --db Brandon 
 
@@ -34,6 +35,7 @@ The output will look like this (when exporting from Compose):
 
 This will dump the database in whichever directory your terminal is currently in.  
 If you are unsure what directory you are in, type 'pwd' in the terminal.
+
     $ pwd  
 
 The dump file will be in a folder named 'dump.'  Within that folder your database files will be inside of a folder with the name of your database.  You will need to know the directory which the dump is in for when you upload the database to Modulus.
@@ -42,6 +44,7 @@ The dump file will be in a folder named 'dump.'  Within that folder your databas
 
     mongorestore -h proximus.modulusmongo.net -u user -p pass
     --authenticationDatabase dbId --db dbId path/to/dump
+
 In the above commands dbId is the unique id of your database. This can be found by inspecting your connection string.
 
     mongodb://<user>:<pass>@proximus.modulusmongo.net:27017/[dbId]
@@ -75,9 +78,11 @@ Next, select that database in your dashboard and select 'administration' to find
 
 
 The command you will type in the terminal follows:
+
     $ mongorestore -h hostURL.com:port -u root -p root --authenticationDatabase dbId --db dbId path/to/dump 
 
 Using the above example, the command will look like this:
+
     $ mongorestore -h apollo.modulusmongo.net -u root -p root
     --authenticationDatabase abu8Papy --db abu8Papy ~/dump/Brandon 
 
@@ -85,6 +90,7 @@ The output will appear like this:
 
 
 If you receive any error similar to this:
+
     Failed: restore error: abu8Papy.system.users: 
     error creating indexes for abu8Papy.system.users: 
     createIndex error: not authorized on 
