@@ -1,9 +1,7 @@
 # Modulus Projects
 
 + [Modulus Runtimes](https://github.com/onmodulus/help/wiki/Modulus-Runtimes)
-+ File Storage
-+ Graceful Shutdowns
-+ Setting Node.js version
++ [Graceful Shutdowns](https://github.com/onmodulus/help/wiki/Graceful-Shutdowns)
 + Using Custom Domains
 + SSL Setup Guide
 + Project Logs
