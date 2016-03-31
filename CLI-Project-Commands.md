@@ -5,7 +5,7 @@
 |project create |Creates a new project|
 |project list|	List your currently available projects |
 | list	| Alias of project list |
-|    project deploy <dir> |    Zips a directory and deploys it to your selected project. If no directory is provided, your current working directory is used |
+|    project deploy <dir> |    Zips a directory and deploys it to your selected project. |
 | deploy <dir> |	Alias of project deploy |
 | project scale <servos> |	Scales a project to use the number of servos given |
 | project stop |	Stops your selected project, if it is running |
