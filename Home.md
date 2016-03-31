@@ -72,8 +72,8 @@ If you believe documentation is out of date, submit an issue.
 
 # Billing
 
-+ Billing Overview
-+ Billing Common Questions
++ [Billing Overview](https://github.com/onmodulus/help/wiki/Billing-Overview)
++ [Billing FAQ](https://github.com/onmodulus/help/wiki/Billing-FAQ)
 
 # Modulus MongoDB
 
