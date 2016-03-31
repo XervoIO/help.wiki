@@ -21,6 +21,7 @@
 Creates a new project.
 
 Params
+
 `No Params`
 
 Prompts
@@ -42,9 +43,11 @@ Prompts
 List your currently available projects.
 
 Params
+
 `No Params`
 
-Prompts
+**Prompts**
+
 `No Prompts`
 
 ##### Example
@@ -75,7 +78,7 @@ Options
 |-r (--registry) |	The registry that will be used when running npm install |
 |-t (--project-type) |	Overrides the auto-detection that occurs normally|
 
-Prompts
+**Prompts**
 
 | Options | Description  |
 |:-------:|-------------:|
@@ -118,7 +121,7 @@ Params
 | servos |	If you're currently scaled to a single region you can provide just the number of servos. |
 | region list |	If you're scaled to more than one region, you must specify each IaaS provider and region. The format is iaas.region=count. |
 
-Prompts
+**Prompts**
 
 | Options | Description  |
 |:-------:|-------------:|
@@ -137,9 +140,10 @@ Prompts
 Stops a currently running project.
 
 Params
+
 `No Params`
 
-*Prompts*
+**Prompts**
 
 | Options | Description  |
 |:-------:|-------------:|
@@ -159,13 +163,14 @@ Params
 Starts a currently stopped project.
 
 Params
+
 `No Params`
 
-*Prompts*
+**Prompts**
 
 | Options | Description  |
 |:-------:|-------------:|
-| select project |	If you have more than one project, you must select the project before continuing. |
+| select project |	Select the project before continuing. |
 
 ##### Example 
 
@@ -181,13 +186,14 @@ Params
 Restarts a currently running project.
 
 Params
+
 `No Params`
 
-*Prompts*
+**Prompts**
 
 | Options | Description  |
 |:-------:|-------------:|
-| select project |	If you have more than one project, you must select the project before continuing.|
+| select project |	Select the project before continuing|
 
 ###### Example
 
@@ -203,9 +209,10 @@ Params
 Retrieves the last 2000 lines of the selected project's logs.
 
 Params
+
 `No Params`
 
-*Options*
+**Options**
 
 | Options | Description  |
 |:-------:|-------------:|
@@ -213,7 +220,7 @@ Params
 | -d (--download) |	Flag that signals to download the logs instead of printing them. |
 | -o (--output)	| Specifies the file to download to. Must be file type tar.gz. |
 
-*Prompts*
+**Prompts**
 
 | Options | Description  |
 |:-------:|-------------:|
@@ -232,20 +239,21 @@ Params
 
 Begins a real-time stream of a project's logs. Logs will continue to stream until canceled.
 
-*Params*
+**Params**
+
 `No Params`
 
 Options
 | Options | Description  |
 |:-------:|-------------:|
-|-p (--project-name) |	The project to retrieve logs from, specified as the project name. This will skip the project selection prompt and get the logs directly from the project with the name specified. |
+|-p (--project-name) |	The project to retrieve logs from |
 
 ##### Prompts
 
 | Options | Description  |
 |:-------:|-------------:|
-|select project |	If you have more than one project, you must select the project before continuing |
-|select servo |	If you have more than one servo, you must select the servo before continuing |
+|select project |	Select the project before continuing |
+|select servo |	Select the servo before continuing |
 
 ##### Example
 
@@ -266,13 +274,13 @@ Clears all log data.
 
 | Options | Description  |
 |:-------:|-------------:|
-| -p (--project-name) |	The project to clear the logs for, specified as the project name. This will skip the project selection prompt and clear the logs for the project with the name specified |
+| -p (--project-name) |	The project to clear the logs for |
 
 *Prompts*
 
 | Options | Description |
 |:-------:|----------:|
-| select project |	If you have more than one project, you must select the project before continuing |
+| select project |	Select the project before continuing |
 
 ##### Example
 
