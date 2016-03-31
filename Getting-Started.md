@@ -10,7 +10,7 @@
 + Getting Started with .NET
 + [Getting Started with Python](https://github.com/onmodulus/help/wiki/Getting-Started-with-Python)
 + [Using Add-ons](https://github.com/onmodulus/help/wiki/Using-Add-Ons)
-+ Using Modulus MongoDB
++ [Using Modulus MongoDB](https://github.com/onmodulus/help/wiki/Using-Modulus-MongoDB)
 + Application Guidelines
 + Organizations
 + Transfers
