@@ -10,8 +10,7 @@ Each notification can listen for a specific event, or any event that changes an 
 
 | Type    | Description                       |            
 |:-------:|:---------------------------------:|
-| crash   |	Fires when Modulus detects an application crash. For applications that are in a constantly crashing  |
-| state, this event will only fire once every 24 hours.    |
+| crash   |	Fires when Modulus detects an application crash. For applications that are in a constantly crashing state, this event will only fire once every 24 hours.    |
 | start	  | The application has been manually started.     |
 | stop    |	The application has been manually stopped. |
 | restart |	The application has been manually restarted. This will not fire unless the actual restart action is taken, not when a application is stopped then started.  |
