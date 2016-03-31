@@ -1,6 +1,6 @@
 # QUICK REFERENCE
 
-| Options | Description  |
+| ------Options------- | Description  |
 |-------------------|-------------------------------:|
 | `project create` |	Creates a new project. |
 | `project list` |	List your currently available projects. |
