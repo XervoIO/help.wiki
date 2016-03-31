@@ -4,7 +4,7 @@
 + [Getting Started with Node.js](https://github.com/onmodulus/help/wiki/Getting-Started-with-Node)
 + [Getting Started with Meteor.js](https://github.com/onmodulus/help/wiki/Getting-Started-with-Meteor)
 + [Getting Started with NGINX / Static](https://github.com/onmodulus/help/wiki/Getting-Started-with-Static)
-+ Getting Started with Java
++ [Getting Started with Java](https://github.com/onmodulus/help/wiki/Getting-Started-with-Java)
 + Getting Started with PHP
 + Getting Started with Corticon
 + Getting Started with .NET
