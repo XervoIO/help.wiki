@@ -33,11 +33,13 @@ Modulus has many balancers in different regions and providers. The rest of this 
 
 Modulus also provides URLs that are health-checked DNS entries that contain all of the above IP addresses. These will typically be used for CNAMEs and described in more detail in the rest of the document.
 
-|     AWS US East              |:--:|  aws-us-east-1a.onmodulus.net          |
-|     Joyent US East           |:--:|   joyent-us-east-1.onmodulus.net       |
-|   Joyent EU Amsterdam        |:--:|  joyent-eu-ams-1.onmodulus.net         |
-|  Digital Ocean US East       |:--:|  digitalocean-us-nyc-3.onmodulus.net   |
-| Digital Ocean Asia Singapore |:--:|  digitalocean-asia-sgp-1.onmodulus.net |
+| Region                       | Load Balancer URLs                     |
+|:----------------------------:|:--------------------------------------:|
+|     AWS US East              |    aws-us-east-1a.onmodulus.net        |
+|     Joyent US East           |   joyent-us-east-1.onmodulus.net       |
+|   Joyent EU Amsterdam        |  joyent-eu-ams-1.onmodulus.net         |
+|  Digital Ocean US East       |  digitalocean-us-nyc-3.onmodulus.net   |
+| Digital Ocean Asia Singapore |  digitalocean-asia-sgp-1.onmodulus.net |
 
 
 
