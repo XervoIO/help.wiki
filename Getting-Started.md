@@ -11,6 +11,6 @@
 + [Getting Started with Python](https://github.com/onmodulus/help/wiki/Getting-Started-with-Python)
 + [Using Add-ons](https://github.com/onmodulus/help/wiki/Using-Add-Ons)
 + [Using Modulus MongoDB](https://github.com/onmodulus/help/wiki/Using-Modulus-MongoDB)
-+ Application Guidelines
-+ Organizations
-+ Transfers
++ [Application Guidelines](https://github.com/onmodulus/help/wiki/Application-Guidelines)
++ [Organizations](https://github.com/onmodulus/help/wiki/Organizations)
++ [Transfers](https://github.com/onmodulus/help/wiki/Transfers)
