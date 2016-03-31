@@ -4,7 +4,7 @@
 + [Graceful Shutdowns](https://github.com/onmodulus/help/wiki/Graceful-Shutdowns)
 + [Using Custom Domains](https://github.com/onmodulus/help/wiki/Custom-Domains)
 + [Application SSL Setup](https://github.com/onmodulus/help/wiki/Application-SSL)
-+ Project Logs
++ [Project Logs](https://github.com/onmodulus/help/wiki/Project-Logs)
 + Project Metrics
 + Project Notifications
 + Project Administration
