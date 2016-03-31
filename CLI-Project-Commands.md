@@ -73,9 +73,7 @@ Options
 | -n (--node-version) |	Specifies the node version to use when deploying Meteor projects. |
 | -f (--force-npm-install) |	Force the deploy to install modules. |
 |-r (--registry) |	The registry that will be used when running npm install |
-|-t (--project-type) |	Specifies type of application you are deploying. Overrides the auto-detection that occurs normally. Acceptable types are:
-nodejs - A typical Node.js application.
-meteor - A Meteor application. |
+|-t (--project-type) |	Overrides the auto-detection that occurs normally.|
 
 Prompts
 
