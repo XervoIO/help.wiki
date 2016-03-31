@@ -8,4 +8,4 @@
 + Project Metrics
 + [Project Notifications](https://github.com/onmodulus/help/wiki/Project-Notifications)
 + Project Administration
-+ Project Auto-Scaling
++ [Project Auto-Scaling](https://github.com/onmodulus/help/wiki/Project-Auto-Scaling)
