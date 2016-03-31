@@ -5,4 +5,4 @@
 + [MongoDB Metrics](https://github.com/onmodulus/help/wiki/MongoDB-Metrics)
 + [MongoDB User Management](https://github.com/onmodulus/help/wiki/MongoDB-User-Management)
 + [Dedicated MongoDB](https://github.com/onmodulus/help/wiki/Dedicated-MongoDB-Pricing)
-+ MongoDB Troubleshooting
++ [MongoDB Troubleshooting](https://github.com/onmodulus/help/wiki/MongoDB-Troubleshooting)
