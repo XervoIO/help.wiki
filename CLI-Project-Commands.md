@@ -1,20 +1,20 @@
 # QUICK REFERENCE
 
 | Options | Description  |
-|-------------------|-------------------------------:|
-|project create|    Creates a new project |
+|-------------------|:-------------------------------:|
+|projectcreate|    Creates a new project |
 | project list |	List your currently available projects. |
 | list	| Alias of project list. |
-| project deploy <dir> |	Zips a directory and deploys it to your selected project. If no directory is provided, your current working directory is used. |
-| deploy <dir> |	Alias of project deploy. |
-| project scale <servos> |	Scales a project to use the number of servos given. |
-| project stop |	Stops your selected project, if it is running. |
-| project start |	Starts your selected project. |
-| project restart |	Restarts your selected project. |
-| project logs |	Retrieves the last 2000 lines of the selected project's logs. |
-| project logs tail |	Begins a real-time stream of a project's logs. |
-| logs tail |	Alias of project logs tail. |
-| project logs clear |	Clear all log data. |
+| project deploy <dir> |	Zips a directory and deploys it to your selected project. If no directory is provided, your current working directory is used |
+| deploy <dir> |	Alias of project deploy |
+| project scale <servos> |	Scales a project to use the number of servos given |
+| project stop |	Stops your selected project, if it is running |
+| project start |	Starts your selected project |
+| project restart |	Restarts your selected project |
+| project logs |	Retrieves the last 2000 lines of the selected project's logs |
+| project logs tail |	Begins a real-time stream of a project's logs |
+| logs tail |	Alias of project logs tail |
+| project logs clear |	Clear all log data |
 
 # PROJECT CREATE
 
