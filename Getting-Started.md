@@ -8,7 +8,7 @@
 + [Getting Started with PHP](https://github.com/onmodulus/help/wiki/Getting-Started-with-PHP)
 + Getting Started with Corticon
 + Getting Started with .NET
-+ Getting Started with Python
++ [Getting Started with Python](https://github.com/onmodulus/help/wiki/Getting-Started-with-Python)
 + Using Add-ons
 + Using Modulus MongoDB
 + Application Guidelines
