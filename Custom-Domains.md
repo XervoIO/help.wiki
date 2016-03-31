@@ -17,13 +17,13 @@ Modulus has many balancers in different regions and providers. The rest of this 
 
  
 
-|Amazon Web Services|      Joyent |Digital Ocean |
+|Amazon Web Services|      Joyent      |Digital Ocean      |
 |:-----------------:|:----------------:|:-----------------:|
 | **US East**       |**US East**       | **US East**       |
 | 54.236.216.66     |72.2.116.221      |104.236.66.147     |
 | 52.4.134.139      |72.2.116.217      |104.236.69.131     |
 |  **EU Amsterdam** |**EU Amsterdam**  |**EU Amsterdam**   |
-|    n/a            |37.153.100.41     | n/a                |
+|    n/a            |37.153.100.41     | n/a               |
 |    n/a            |37.153.100.39     | n/a               |
 |**Asia Singapore** |**Asia Singapore**|**Asia Singapore** |
 | n/a               | n/a              |128.199.68.65      |
@@ -33,16 +33,19 @@ Modulus has many balancers in different regions and providers. The rest of this 
 
 Modulus also provides URLs that are health-checked DNS entries that contain all of the above IP addresses. These will typically be used for CNAMEs and described in more detail in the rest of the document.
 
-AWS US East
-aws-us-east-1a.onmodulus.net
-Joyent US East
-joyent-us-east-1.onmodulus.net
-Joyent EU Amsterdam
-joyent-eu-ams-1.onmodulus.net
-Digital Ocean US East
-digitalocean-us-nyc-3.onmodulus.net
-Digital Ocean Asia Singapore
-digitalocean-asia-sgp-1.onmodulus.net
+|     AWS US East              |  aws-us-east-1a.onmodulus.net         |
+|     Joyent US East           |  joyent-us-east-1.onmodulus.net       |
+|   Joyent EU Amsterdam        | joyent-eu-ams-1.onmodulus.net         |
+|  Digital Ocean US East       | digitalocean-us-nyc-3.onmodulus.net   |
+| Digital Ocean Asia Singapore | digitalocean-asia-sgp-1.onmodulus.net |
+
+
+
+
+
+
+
+
  
 
 # YOUR ONMODULUS.NET URL
