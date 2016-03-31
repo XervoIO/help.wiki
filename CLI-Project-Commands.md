@@ -82,7 +82,7 @@ Zips a directory and deploys it to your selected project. If no directory is pro
 
 | Options | Description  |
 |:-------:|-------------:|
-| select project |	If you have more than one project, select the project before continuing |
+| select project |	Select the project before continuing |
 
 ##### Example
 
@@ -125,7 +125,7 @@ Scales a project to use the number of servos, IaaS providers, and regions specif
 
 | Options | Description  |
 |:-------:|-------------:|
-| select project |	If you have more than one project, select the correct project |
+| select project |	Select the correct project |
 
 ##### Example - Single Region
 
@@ -224,8 +224,8 @@ Retrieves the last 2000 lines of the selected project's logs.
 
 | Options | Description  |
 |:-------:|-------------:|
-| select project |	If you have more than one project, you must select the project before continuing. |
-| select servo |	If you have more than one servo, you must select the servo before continuing. |
+| select project |	Select the project before continuing. |
+| select servo |	Select the servo before continuing. |
 
 ##### Example
 
