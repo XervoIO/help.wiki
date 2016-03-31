@@ -143,7 +143,7 @@ Params
 
 | Options | Description  |
 |:-------:|-------------:|
-| select project |	If you have more than one project, you must select the project before continuing. |
+| select project |	You must select the project before continuing. |
 
 ##### Example
 
