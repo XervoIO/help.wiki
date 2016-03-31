@@ -62,24 +62,24 @@ Params
 
 | Options | Description  |
 |:-------:|-------------:|
-| dir (optional) | 	The directory to deploy. |
+| dir (optional) | 	The directory to deploy |
 
 Options
 
 | Options | Description  |
 |:-------:|-------------:|
-| -p (--project-name) |	The project to deploy to, specified as the project name. |
-| -m (--include-modules) |	Indicates you would like to include any node_modules folders. |
-| -n (--node-version) |	Specifies the node version to use when deploying Meteor projects. |
-| -f (--force-npm-install) |	Force the deploy to install modules. |
+| -p (--project-name) |	The project to deploy to, specified as the project name |
+| -m (--include-modules) |	Indicates you would like to include any node_modules folders |
+| -n (--node-version) |	Specifies the node version to use when deploying Meteor projects |
+| -f (--force-npm-install) |	Force the deploy to install modules |
 |-r (--registry) |	The registry that will be used when running npm install |
-|-t (--project-type) |	Overrides the auto-detection that occurs normally.|
+|-t (--project-type) |	Overrides the auto-detection that occurs normally|
 
 Prompts
 
 | Options | Description  |
 |:-------:|-------------:|
-| select project |	If you have more than one project, and do not provide a project name, you must select the project before continuing. |
+| select project |	If you have more than one project, select the project before continuing |
 
 ##### Example
 
@@ -244,8 +244,8 @@ Options
 
 | Options | Description  |
 |:-------:|-------------:|
-|select project |	If you have more than one project, you must select the project before continuing. |
-|select servo |	If you have more than one servo, you must select the servo before continuing. |
+|select project |	If you have more than one project, you must select the project before continuing |
+|select servo |	If you have more than one servo, you must select the servo before continuing |
 
 ##### Example
 
@@ -266,13 +266,13 @@ Clears all log data.
 
 | Options | Description  |
 |:-------:|-------------:|
-| -p (--project-name) |	The project to clear the logs for, specified as the project name. This will skip the project selection prompt and clear the logs for the project with the name specified. |
+| -p (--project-name) |	The project to clear the logs for, specified as the project name. This will skip the project selection prompt and clear the logs for the project with the name specified |
 
 *Prompts*
 
 | Options | Description |
 |:-------:|----------:|
-| select project |	If you have more than one project, you must select the project before continuing. |
+| select project |	If you have more than one project, you must select the project before continuing |
 
 ##### Example
 
