@@ -86,9 +86,9 @@ If you believe documentation is out of date, submit an issue.
 
 # Command Line Interface (CLI)
 
-+ Specifying Target Project
-+ Generating and Using API Tokens
-+ Ignoring Files During a Deploy
++ [Modulus CLI Basics](https://github.com/onmodulus/help/wiki/Modulus-CLI-Basics)
++ [CLI Quick Reference](https://github.com/onmodulus/help/wiki/CLI-Quick-Reference)
++ [CLI Project Commands](https://github.com/onmodulus/help/wiki/CLI-Project-Commands)
 
 # Add-on Provider Documentation
 
