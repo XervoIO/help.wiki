@@ -20,11 +20,11 @@
 
 Creates a new project.
 
-Params
+**Params**
 
 `No Params`
 
-Prompts
+**Prompts**
 
 | Options | Description  |
 |:-------:|-------------:|
@@ -42,7 +42,7 @@ Prompts
 
 List your currently available projects.
 
-Params
+**Params**
 
 `No Params`
 
@@ -61,13 +61,13 @@ Params
 
 Zips a directory and deploys it to your selected project. If no directory is provided, your current working directory is used. During a deploy your logs will be streamed in real-time.
 
-Params
+**Params**
 
 | Options | Description  |
 |:-------:|-------------:|
 | dir (optional) | 	The directory to deploy |
 
-Options
+**Options**
 
 | Options | Description  |
 |:-------:|-------------:|
@@ -114,7 +114,7 @@ Options
 
 Scales a project to use the number of servos, IaaS providers, and regions specified. For multi-region scaling please read the scaling documentation for more details.
 
-Params
+**Params**
 
 | Options | Description  |
 |:-------:|-------------:|
@@ -139,7 +139,7 @@ Params
 
 Stops a currently running project.
 
-Params
+**Params**
 
 `No Params`
 
@@ -162,7 +162,7 @@ Params
 
 Starts a currently stopped project.
 
-Params
+**Params**
 
 `No Params`
 
@@ -185,7 +185,7 @@ Params
 
 Restarts a currently running project.
 
-Params
+**Params**
 
 `No Params`
 
@@ -208,7 +208,7 @@ Params
 
 Retrieves the last 2000 lines of the selected project's logs.
 
-Params
+**Params**
 
 `No Params`
 
@@ -248,7 +248,7 @@ Options
 |:-------:|-------------:|
 |-p (--project-name) |	The project to retrieve logs from |
 
-##### Prompts
+**Prompts**
 
 | Options | Description  |
 |:-------:|-------------:|
@@ -269,14 +269,15 @@ Options
 
 Clears all log data.
 
-*Params*
+**Params**
+
 `No Params`
 
 | Options | Description  |
 |:-------:|-------------:|
 | -p (--project-name) |	The project to clear the logs for |
 
-*Prompts*
+**Prompts**
 
 | Options | Description |
 |:-------:|----------:|
