@@ -60,17 +60,15 @@ If you believe documentation is out of date, submit an issue.
 
 # Projects
 
-+ Modulus Runtimes
-+ File Storage
-+ Graceful Shutdowns
-+ Setting Node.js version
-+ Using Custom Domains
-+ SSL Setup Guide
-+ Project Logs
++ [Modulus Runtimes](https://github.com/onmodulus/help/wiki/Modulus-Runtimes)
++ [Graceful Shutdowns](https://github.com/onmodulus/help/wiki/Graceful-Shutdowns)
++ [Using Custom Domains](https://github.com/onmodulus/help/wiki/Custom-Domains)
++ [Application SSL Setup](https://github.com/onmodulus/help/wiki/Application-SSL)
++ [Project Logs](https://github.com/onmodulus/help/wiki/Project-Logs)
 + Project Metrics
-+ Project Notifications
++ [Project Notifications](https://github.com/onmodulus/help/wiki/Project-Notifications)
 + Project Administration
-+ Project Auto-Scaling
++ [Project Auto-Scaling](https://github.com/onmodulus/help/wiki/Project-Auto-Scaling)
 
 # Billing
 
