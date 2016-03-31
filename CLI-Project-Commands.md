@@ -68,11 +68,11 @@ Options
 
 | Options | Description  |
 |:-------:|-------------:|
-| -p (--project-name) |	The project to deploy to, specified as the project name. This will skip the project selection prompt and deploy directly to the project with the name specified. |
-| -m (--include-modules) |	Indicates you would like to include any node_modules folders in your project bundle. |
-| -n (--node-version) |	Specifies the node version to use when deploying Meteor projects, if applicable. |
-| -f (--force-npm-install) |	Force the deploy to install modules for your project rather than using cached modules. |
-|-r (--registry) |	The registry that will be used when running npm install when your project is deployed. |
+| -p (--project-name) |	The project to deploy to, specified as the project name. |
+| -m (--include-modules) |	Indicates you would like to include any node_modules folders. |
+| -n (--node-version) |	Specifies the node version to use when deploying Meteor projects. |
+| -f (--force-npm-install) |	Force the deploy to install modules. |
+|-r (--registry) |	The registry that will be used when running npm install |
 |-t (--project-type) |	Specifies type of application you are deploying. Overrides the auto-detection that occurs normally. Acceptable types are:
 nodejs - A typical Node.js application.
 meteor - A Meteor application. |
